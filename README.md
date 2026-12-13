@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Milton Peluffo, Android Developer" width="100%">
+</p>
+
 <h1 align="center">👋 Hi, I'm Milton Peluffo</h1>
 <h3 align="center">💚 Android Developer | Kotlin & Jetpack Compose</h3>
 
@@ -8,21 +12,27 @@ Mobile developer focused on clean, modern and scalable Android apps using Kotlin
 <img align="right" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmtuODhiMHB0emx0cXA4a2w0MjJwYXVrMGVuZjRydndwYnNmYWs0MiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/B0ifefWijDGktTd683/giphy.gif" width="500" />
 
 ### About Me
-• Android developer focused on building clean, robust and scalable applications  
-• Enjoy working across the full development flow, from polished interfaces to solid data handling  
-• Interested in writing testable and maintainable code  
-• Familiar with Clean Architecture (MVVM + Repository)  
-• Always learning and improving one feature at a time
+- Android developer focused on creating maintainable and scalable mobile applications.
+- Experienced in building modern UIs with Kotlin and Jetpack Compose.
+- Interested in software architecture, clean code and application performance.
+- Familiar with MVVM, Repository Pattern and Clean Architecture.
+- Enjoy working with local databases, APIs and backend integrations.
+- Continuously learning and improving my development skills.
 
-### English level: *B1* (reading technical documentation comfortably) ###
+### English level: *B1* (comfortable reading technical documentation)
+
 ---
 
 ### Tech Stack
-**Android (core):** Kotlin · Jetpack Compose · Coroutines · Flow · Navigation  
-**Data & Networking:** Room · DataStore · Retrofit  
-**Architecture & DI:** Clean Architecture (MVVM + Repository) · Hilt  
-**Backend Services:** Firebase (Auth · Firestore · Storage) · Supabase (Auth · OTP · Storage/Buckets · PostgREST)  
-**Tools:** Android Studio · Git · GitHub · Postman · Figma  
+**Android Development:** Kotlin · Java · Jetpack Compose · Coroutines · Flow · Navigation  
+**UI & Animations:** Lottie · Jetpack Compose Animations · Compose Coil  
+**Architecture & Design Patterns:** Clean Architecture · MVVM · Repository Pattern · Use Case Pattern  
+**Data & Persistence:** Room · DataStore  
+**Networking & APIs:** Retrofit · REST APIs  
+**Dependency Injection:** Dagger Hilt  
+**Backend & Cloud:** Supabase (Auth · OAuth · OTP · Storage/Buckets· PostgREST) · Firebase   
+**Testing:** JUnit · MockK  
+**Development Tools:** Android Studio · Git · GitHub · Postman · Figma
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,git,github,firebase,supabase,postman,figma" />
