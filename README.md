@@ -51,3 +51,24 @@ Mobile developer focused on clean, modern and scalable Android apps using Kotlin
   
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Milton-Peluffo&layout=compact&theme=dark&hide_border=true" alt="Top Langs" height="160"/>
 </div> 
+
+---
+
+## Featured Projects
+
+<table align="center" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/Milton-Peluffo/WeatDot">
+        <img src="https://raw.githubusercontent.com/Milton-Peluffo/WeatDot/main/assets/banner/banner.png" alt="WeatDot cover" width="100%">
+      </a>
+      <h3><a href="https://github.com/Milton-Peluffo/WeatDot">WeatDot</a></h3>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/Milton-Peluffo/Habitii-Showcase">
+        <img src="https://raw.githubusercontent.com/Milton-Peluffo/Habitii-Showcase/main/assets/banner/banner.png" alt="Habitii cover" width="100%">
+      </a>
+      <h3><a href="https://github.com/Milton-Peluffo/Habitii-Showcase">Habitii</a></h3>
+    </td>
+  </tr>
+</table>
