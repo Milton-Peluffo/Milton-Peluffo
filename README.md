@@ -19,7 +19,7 @@ Mobile developer focused on clean, modern and scalable Android apps using Kotlin
 - Enjoy working with local databases, APIs and backend integrations.
 - Continuously learning and improving my development skills.
 
-### English level: *B1* (comfortable reading technical documentation)
+### English level: *B1* - comfortable speaking, listening, and reading technical documentation
 
 ---
 
